@@ -1,7 +1,7 @@
 # biflowgo · Laboratorio DevOps
 
 Plataforma de despliegue de una API backend en Kubernetes sobre DigitalOcean,
-aplicando IaC para el aprovisionamiento de infraestructura, manifiestos de k8s por ambiente y despliegue continuo con github action.
+aplicando IaC para el aprovisionamiento de infraestructura, manifiestos de k8s por ambiente y despliegue continuo.
 
 ## Arquitectura
 
