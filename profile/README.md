@@ -19,9 +19,9 @@ flowchart LR
 
 | Repo | Qué contiene | Tecnologías |
 |---|---|---|
-| [infra](../infra) | Clúster Kubernetes administrado y red en DigitalOcean | Terraform |
-| [k8s-manifests](../k8s-manifests) | Manifiestos de la aplicación, con overlays por ambiente (local y cloud) | Kubernetes, Kustomize, NGINX Ingress |
-| [backend](../backend) | API REST y su imagen de contenedor | TypeScript, Node.js, Docker |
+| [infra](https://github.com/biflowgo/infra) | Clúster Kubernetes administrado y red en DigitalOcean | Terraform |
+| [k8s-manifests](https://github.com/biflowgo/k8s-manifests) | Manifiestos de la aplicación, con overlays por ambiente (local y cloud) | Kubernetes, Kustomize, NGINX Ingress |
+| [backend](https://github.com/biflowgo/backend) | API REST y su imagen de contenedor | TypeScript, Node.js, Docker |
 
 ## Estado y roadmap
 
